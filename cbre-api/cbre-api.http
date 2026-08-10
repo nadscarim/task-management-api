@@ -1,0 +1,6 @@
+@cbre_api_HostAddress = http://localhost:5150
+
+GET {{cbre_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
